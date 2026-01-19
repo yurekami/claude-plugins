@@ -1,0 +1,34 @@
+{
+  "name": "yurekami-plugins",
+  "owner": {
+    "name": "yurekami"
+  },
+  "metadata": {
+    "description": "Claude Code plugins for escaping AI sameness and unlocking creative diversity",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "anti-sameness",
+      "source": {
+        "source": "github",
+        "repo": "yurekami/anti-sameness-plugin"
+      },
+      "description": "Escape mode collapse with Verbalized Sampling. Includes 7 skills and 6 commands for design, writing, brainstorming, and security research.",
+      "version": "1.0.0",
+      "author": {
+        "name": "yurekami"
+      },
+      "license": "MIT",
+      "keywords": [
+        "creativity",
+        "verbalized-sampling",
+        "mode-collapse",
+        "design",
+        "writing",
+        "brainstorming",
+        "security"
+      ]
+    }
+  ]
+}
