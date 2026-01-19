@@ -11,8 +11,8 @@
     {
       "name": "anti-sameness",
       "source": {
-        "source": "github",
-        "repo": "yurekami/anti-sameness-plugin"
+        "source": "url",
+        "url": "https://github.com/yurekami/anti-sameness-plugin.git"
       },
       "description": "Escape mode collapse with Verbalized Sampling. Includes 7 skills and 6 commands for design, writing, brainstorming, and security research.",
       "version": "1.0.0",
